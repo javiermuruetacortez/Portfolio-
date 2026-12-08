@@ -1,3 +1,4 @@
+
 /* GLOBAL STYLING */
 * {
   margin: 0;
@@ -7,6 +8,10 @@
   text-decoration: none;
   scroll-behavior: smooth;
   list-style: none;
+}
+
+body {
+  overflow-x: hidden;
 }
 
 /* HEADER */
@@ -214,7 +219,7 @@ section {
   transform: scale(1.1);
 }
 
-/* Project Section */
+/* PROJECT SECTION */
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -234,12 +239,12 @@ section {
   color: #e2e8f0;
   border-radius: 3rem;
   cursor: pointer;
-  transition: 0.3 ease-in-out;
+  transition: 0.3s ease-in-out;
 }
 
 .project-card:hover {
   background-color: #94a3b8;
-  border: #94a3b8;
+  border-color: #94a3b8;
   color: #e2e8f0;
   transform: translateY(-10px) scale(1.02);
   box-shadow: 0 5px 15px #334155;
@@ -247,10 +252,11 @@ section {
 
 .project-card img {
   width: 20vw;
+  max-width: 100%;
   border-radius: 1rem;
 }
 
-/* Contact Section */
+/* CONTACT SECTION */
 .input-box {
   display: flex;
   flex-direction: column;
@@ -259,36 +265,41 @@ section {
   text-align: center;
   gap: 2rem;
   margin-top: 5rem;
+  width: 100%;
 }
 
 .input-box input {
+  width: 100%;
+  max-width: 650px;
   border-radius: 3rem;
   border: 2px solid black;
-  padding: 2rem 8rem;
-  font-size: 3rem;
+  padding: 1.5rem 3rem;
+  font-size: 1.5rem;
 }
 
-.input-box::placeholder {
-  font-size: 3rem;
+.input-box input::placeholder {
+  font-size: 1rem;
 }
 
 .input {
   position: relative;
+  width: 100%;
+  max-width: 650px;
 }
 
 .input i {
   position: absolute;
-  font-size: 4rem;
+  font-size: 2rem;
   top: 50%;
   left: 10px;
   transform: translate(50%, -50%);
 }
 
-/* Footer Section */
+/* FOOTER SECTION */
 footer {
   bottom: 0;
   left: 0;
-  height: 10rem;
+  min-height: 10rem;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -296,12 +307,15 @@ footer {
   align-items: center;
   justify-content: center;
   background-color: cadetblue;
+  padding: 2rem 1rem;
 }
 
 footer ul {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 3rem;
+  flex-wrap: wrap;
 }
 
 footer ul li a {
@@ -310,12 +324,14 @@ footer ul li a {
 }
 
 .copyright {
-  font-size: 300;
-  margin-top: 2rem;
+  font-size: 0.8rem;
+  margin-top: 1rem;
+  text-align: center;
 }
 
-
+/* ================================= */
 /* BIG SCREENS */
+/* ================================= */
 @media (min-width: 1200px) {
   header {
     width: 75%;
@@ -330,7 +346,9 @@ footer ul li a {
   }
 }
 
+/* ================================= */
 /* MEDIUM SCREENS */
+/* ================================= */
 @media (max-width: 1199px) and (min-width: 769px) {
   header {
     width: 95%;
@@ -364,7 +382,9 @@ footer ul li a {
   }
 }
 
+/* ================================= */
 /* SMALL SCREENS */
+/* ================================= */
 @media (max-width: 768px) and (min-width: 481px) {
   header {
     width: 95%;
@@ -443,7 +463,9 @@ footer ul li a {
   }
 }
 
+/* ================================= */
 /* PHONES */
+/* ================================= */
 @media (max-width: 480px) {
   header {
     width: 95%;
@@ -544,10 +566,18 @@ footer ul li a {
     gap: 1.5rem;
   }
 
+  .input {
+    width: 100%;
+  }
+
   .input-box input {
     width: 100%;
     padding: 1rem 2.5rem;
     font-size: 1rem;
+  }
+
+  .input-box input::placeholder {
+    font-size: 0.85rem;
   }
 
   .input i {
