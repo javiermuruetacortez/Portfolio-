@@ -268,31 +268,38 @@ section {
   width: 100%;
 }
 
-.input-box input {
-  width: 100%;
-  max-width: 650px;
-  border-radius: 3rem;
-  border: 2px solid black;
-  padding: 1.5rem 3rem;
-  font-size: 1.5rem;
-}
-
-.input-box input::placeholder {
-  font-size: 1rem;
-}
-
 .input {
   position: relative;
   width: 100%;
   max-width: 650px;
 }
 
+.input-box input {
+  width: 100%;
+  border-radius: 3rem;
+  border: 2px solid black;
+  padding: 1.5rem 2rem 1.5rem 4rem;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-box input::placeholder {
+  font-size: 1rem;
+}
+
 .input i {
   position: absolute;
-  font-size: 2rem;
+  font-size: 1.8rem;
   top: 50%;
-  left: 10px;
-  transform: translate(50%, -50%);
+  left: 1.2rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* CONTACT BUTTON */
+.input-box .btn {
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
 }
 
 /* FOOTER SECTION */
@@ -329,9 +336,8 @@ footer ul li a {
   text-align: center;
 }
 
-/* ================================= */
+
 /* BIG SCREENS */
-/* ================================= */
 @media (min-width: 1200px) {
   header {
     width: 75%;
@@ -346,9 +352,7 @@ footer ul li a {
   }
 }
 
-/* ================================= */
 /* MEDIUM SCREENS */
-/* ================================= */
 @media (max-width: 1199px) and (min-width: 769px) {
   header {
     width: 95%;
@@ -382,9 +386,7 @@ footer ul li a {
   }
 }
 
-/* ================================= */
 /* SMALL SCREENS */
-/* ================================= */
 @media (max-width: 768px) and (min-width: 481px) {
   header {
     width: 95%;
@@ -463,9 +465,7 @@ footer ul li a {
   }
 }
 
-/* ================================= */
 /* PHONES */
-/* ================================= */
 @media (max-width: 480px) {
   header {
     width: 95%;
