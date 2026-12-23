@@ -1,4 +1,6 @@
-/* GLOBAL STYLING */
+/* =========================================
+   GLOBAL STYLING
+   ========================================= */
 * {
   margin: 0;
   padding: 0;
@@ -9,7 +11,9 @@
   list-style: none;
 }
 
-/* HEADER */
+/* =========================================
+   HEADER & NAVIGATION
+   ========================================= */
 header {
   position: fixed;
   top: 1rem;
@@ -41,7 +45,6 @@ header {
   transform: scale(1.1);
 }
 
-/* NAVIGATION */
 .nav-links {
   display: flex;
   align-items: center;
@@ -72,13 +75,6 @@ li a:hover::before {
   width: 100%;
 }
 
-/* VISIT BUTTON */
-.btn-group {
-  display: flex;
-  gap: 1rem;
-  margin-top: auto;
-}
-
 .visit-btn {
   display: inline-block;
   padding: 0.8rem 1.5rem;
@@ -95,18 +91,19 @@ li a:hover::before {
 }
 
 .visit-btn:hover {
-  background: #0f172a; /* Deeper slate so it stands out on the #94a3b8 card hover */
+  background: #0f172a;
   transform: scale(1.05);
   color: #ffffff;
 }
 
-/* MENU ICON */
 #menu-icon {
   font-size: 2rem;
   display: none;
 }
 
-/* SECTIONS */
+/* =========================================
+   SECTIONS & ABOUT
+   ========================================= */
 section {
   min-height: 100vh;
   padding: 8rem 5%;
@@ -114,7 +111,6 @@ section {
   position: relative;
 }
 
-/* ABOUT SECTION */
 .about {
   display: flex;
   align-items: center;
@@ -143,7 +139,6 @@ section {
   object-fit: cover;
 }
 
-/* INFORMATION BOX */
 .info-box {
   display: flex;
   flex-direction: column;
@@ -174,7 +169,9 @@ section {
   font-size: 2rem;
 }
 
-/* BUTTON GROUP */
+/* =========================================
+   SHARED BUTTONS & SOCIAL ICONS
+   ========================================= */
 .btn-group {
   display: flex;
   justify-content: center;
@@ -184,10 +181,10 @@ section {
 }
 
 .btn {
+  display: inline-block;
   border-radius: 3rem;
-  text-decoration: none;
   padding: 0.8rem 2rem;
-  color: white;
+  color: #ffffff;
   background: #ef476f;
   cursor: pointer;
   font-weight: 500;
@@ -198,10 +195,9 @@ section {
 .btn:hover {
   transform: translateY(-4px) scale(1.05);
   background: #334155;
-  box-shadow: 0 5px 15px #334155;
+  box-shadow: 0 5px 15px rgba(51, 65, 85, 0.4);
 }
 
-/* SOCIAL ICONS */
 .socials {
   display: flex;
   gap: 2rem;
@@ -222,7 +218,9 @@ section {
   transform: scale(1.1);
 }
 
-/* Project Section */
+/* =========================================
+   PROJECTS SECTION
+   ========================================= */
 .section-title {
   text-align: center;
   margin-bottom: 2.5rem;
@@ -261,7 +259,7 @@ section {
   width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  object-position: top; /* Keeps your site's navbar/hero from getting cropped */
+  object-position: top;
   border-radius: 1rem;
 }
 
@@ -279,23 +277,16 @@ section {
   margin: 0;
 }
 
-/* Button Layout & Styling */
-.btn-group {
-  display: flex;
-  gap: 1rem;
+.project-card .btn-group {
   margin-top: auto;
 }
 
-.btn {
+.project-card .btn {
   padding: 0.6rem 1.25rem;
+  background: transparent;
   border: 2px solid #e2e8f0;
-  border-radius: 999px;
   color: #e2e8f0;
-  text-decoration: none;
   font-weight: 600;
-  transition:
-    background-color 0.2s ease,
-    color 0.2s ease;
 }
 
 .project-card:hover .btn {
@@ -303,49 +294,57 @@ section {
   color: #0f172a;
 }
 
-.btn:hover {
+.project-card .btn:hover {
   background-color: #0f172a;
-  color: #ffffff !important;
+  color: #ffffff;
+  transform: none;
+  box-shadow: none;
 }
-/* Contact Section */
+
+/* =========================================
+   CONTACT SECTION
+   ========================================= */
 .input-box {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: 2rem;
-  margin-top: 5rem;
-}
-
-.input-box input {
-  border-radius: 3rem;
-  border: 2px solid black;
-  padding: 2rem 8rem;
-  font-size: 3rem;
-}
-
-.input-box::placeholder {
-  font-size: 3rem;
+  gap: 1.5rem;
+  margin-top: 3rem;
 }
 
 .input {
   position: relative;
+  width: 100%;
+  max-width: 500px;
+}
+
+.input-box input {
+  width: 100%;
+  border-radius: 3rem;
+  border: 2px solid #0f172a;
+  padding: 1rem 1.5rem 1rem 3.5rem;
+  font-size: 1.1rem;
+}
+
+.input-box input::placeholder {
+  font-size: 1.1rem;
 }
 
 .input i {
   position: absolute;
-  font-size: 4rem;
+  font-size: 1.5rem;
   top: 50%;
-  left: 10px;
-  transform: translate(50%, -50%);
+  left: 1.25rem;
+  transform: translateY(-50%);
 }
 
-/* Footer Section */
+/* =========================================
+   FOOTER
+   ========================================= */
 footer {
-  bottom: 0;
-  left: 0;
-  height: 10rem;
+  padding: 2.5rem 1rem;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -353,73 +352,191 @@ footer {
   align-items: center;
   justify-content: center;
   background-color: cadetblue;
+  color: #ffffff;
 }
 
 footer ul {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  gap: 3rem;
+  gap: 2rem;
 }
 
 footer ul li a {
-  color: white;
+  color: #ffffff;
   font-weight: 600;
 }
 
 .copyright {
-  font-size: 300;
-  margin-top: 2rem;
+  font-size: 0.9rem;
+  font-weight: 300;
+  margin-top: 0.5rem;
 }
 
-/* RESPONSIVE DESIGN */
+/* =========================================
+   RESPONSIVE DESIGN (ALL SCREEN SIZES)
+   ========================================= */
+
+/* 1. TABLETS & SMALL LAPTOPS (<= 900px) */
 @media (max-width: 900px) {
   header {
-    width: 95%;
+    width: 92%;
     gap: 1rem;
-    padding: 1rem 1.5rem;
+    padding: 0.8rem 1.25rem;
   }
 
   .nav-links {
     gap: 1rem;
   }
 
-  .about .about-container {
-    gap: 2rem;
+  .about img {
+    width: 40vw;
+    max-width: 320px;
   }
 
   .info-box h1 {
     font-size: 3rem;
   }
+
+  .project-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
 }
 
+/* 2. MOBILE PHONES & PORTRAIT TABLETS (<= 768px) */
 @media (max-width: 768px) {
   header {
+    width: 92%;
     justify-content: space-between;
+    padding: 0.75rem 1.5rem;
   }
 
-  .about .about-container {
+  #menu-icon {
+    display: block;
+    cursor: pointer;
+    color: #ffffff;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 0.75rem);
+    left: 0;
+    width: 100%;
     flex-direction: column;
-    text-align: center;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    background-color: cadetblue;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+    display: none;
   }
 
-  .about img {
-    width: 60vw;
+  .nav-links.active {
+    display: flex;
   }
 
-  .info-box h1 {
-    font-size: 2.5rem;
-  }
-
-  .info-box h3 {
-    font-size: 1.3rem;
-  }
-
-  .info-box span {
-    font-size: 1.5rem;
+  header .visit-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
   }
 
   section {
-    padding: 7rem 1.5rem;
+    padding: 6.5rem 1.25rem 4rem;
+    min-height: auto;
+  }
+
+  .about {
+    padding-top: 7.5rem;
+  }
+
+  .about img {
+    width: 55vw;
+    max-width: 260px;
+  }
+
+  .info-box {
+    padding: 1rem 0;
+    gap: 1rem;
+  }
+
+  .info-box h1 {
+    font-size: 2.4rem;
+    line-height: 1.2;
+  }
+
+  .info-box h3 {
+    font-size: 1.25rem;
+  }
+
+  .info-box span {
+    font-size: 1.4rem;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 2rem 1.5rem;
   }
 }
 
+/* 3. SMALL PHONES (<= 480px) */
+@media (max-width: 480px) {
+  header {
+    width: 94%;
+    padding: 0.65rem 1rem;
+  }
+
+  .logo {
+    font-size: 1.1rem;
+  }
+
+  header .visit-btn {
+    display: none;
+  }
+
+  .about img {
+    width: 65vw;
+    max-width: 220px;
+  }
+
+  .info-box h1 {
+    font-size: 2rem;
+  }
+
+  .info-box span {
+    font-size: 1.2rem;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-group .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .socials {
+    gap: 1.5rem;
+  }
+
+  .socials i {
+    font-size: 2rem;
+  }
+
+  .input-box input {
+    padding: 0.85rem 1.25rem 0.85rem 3rem;
+    font-size: 1rem;
+  }
+
+  footer ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
