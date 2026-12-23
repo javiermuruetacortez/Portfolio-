@@ -51,7 +51,7 @@ header {
   gap: 1.5rem;
 }
 
-li a {
+.nav-links li a {
   position: relative;
   color: white;
   font-weight: 300;
@@ -59,7 +59,7 @@ li a {
   transition: color 0.3s ease-in-out;
 }
 
-li a::before {
+.nav-links li a::before {
   position: absolute;
   content: "";
   width: 0;
@@ -71,7 +71,7 @@ li a::before {
   background: #334155;
 }
 
-li a:hover::before {
+.nav-links li a:hover::before {
   width: 100%;
 }
 
@@ -96,9 +96,15 @@ li a:hover::before {
   color: #ffffff;
 }
 
+.menu-toggle,
+#menu-icon {
+  display: none;
+}
+
 #menu-icon {
   font-size: 2rem;
-  display: none;
+  cursor: pointer;
+  color: #ffffff;
 }
 
 /* =========================================
@@ -415,8 +421,6 @@ footer ul li a {
 
   #menu-icon {
     display: block;
-    cursor: pointer;
-    color: #ffffff;
   }
 
   .nav-links {
@@ -434,7 +438,7 @@ footer ul li a {
     display: none;
   }
 
-  .nav-links.active {
+  .menu-toggle:checked ~ .nav-links {
     display: flex;
   }
 
